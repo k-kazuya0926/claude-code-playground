@@ -1,0 +1,8 @@
+{
+  "name": "demo-plugin",
+  "description": "動作確認用のシンプルなPlugin",
+  "version": "1.0.0",
+  "author": {
+    "name": "k-kazuya0926"
+  }
+}
